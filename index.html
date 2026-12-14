@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f6f4; --fg:#1c1c1b; --muted:#6b6b68; --line:rgba(28,28,27,.1); --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --fg:#ececea; --muted:#9a9a96; --line:rgba(236,236,234,.1); --card:#1c1c1c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+  h1 { font-size: 28px; font-weight: 500; margin: 0 0 8px; }
+  p.lede { color: var(--muted); margin: 0 0 40px; }
+  a.card { display:block; padding:20px 24px; margin-bottom:12px; background:var(--card); border:1px solid var(--line); border-radius:12px; color:inherit; text-decoration:none; transition: border-color .15s ease; }
+  a.card:hover, a.card:focus-visible { border-color: var(--muted); }
+  a.card:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+  .t { font-size: 18px; font-weight: 500; }
+  .d { color: var(--muted); margin-top: 4px; }
+  .k { color: var(--muted); font: 13px/1.4 ui-monospace, Consolas, monospace; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Demos</h1>
+  <p class="lede">Interactive explainers and website concepts</p>
+
+  <a class="card" href="crowded-door/">
+    <div class="t">The Crowded Door Problem</div>
+    <div class="d">An interactive explainer of copper-catalyzed, N²-selective hydroamination of cyclopropenes with pyrazoles (Dong group, JACS 2023)</div>
+    <div class="k">crowded-door/</div>
+  </a>
+
+  <a class="card" href="olabisi-lab/">
+    <div class="t">Olabisi Lab website</div>
+    <div class="d">A redesign concept for the Olabisi Lab at UC Irvine</div>
+    <div class="k">olabisi-lab/</div>
+  </a>
+</main>
+</body>
+</html>
